@@ -4,7 +4,7 @@
 
 <h1>Учебные задания</h1>
 
-<p><i>Практическое задание №[Номер]: многофайловый проект на языке C с использованием структур и Git</i></p>
+
 
 <img src="https://img.shields.io/badge/Университет-СибГУТИ-1f6feb?style=for-the-badge" alt="[ВУЗ]">
 <img src="https://img.shields.io/badge/Группа-ИКС633-8957e5?style=for-the-badge" alt="Группа">
