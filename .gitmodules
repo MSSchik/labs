@@ -1,0 +1,3 @@
+[submodule "lab9_git/typo-finder"]
+	path = lab9_git/typo-finder
+	url = https://github.com/Sinioropomidoro/typo-finder
